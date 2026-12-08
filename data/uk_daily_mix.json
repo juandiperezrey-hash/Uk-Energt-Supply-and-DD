@@ -1,38 +1,38 @@
 {
   "country": "United Kingdom",
-  "period_start": "2026-12-06T18:00:00Z",
-  "period_end": "2026-12-07T18:00:00Z",
-  "generated_at_utc": "2026-12-07T18:57:01.283012Z",
+  "period_start": "2026-12-07T17:00:00Z",
+  "period_end": "2026-12-08T17:00:00Z",
+  "generated_at_utc": "2026-12-08T17:59:20.818653Z",
   "source": "NESO Carbon Intensity API (api.carbonintensity.org.uk)",
   "mix": [
     {
       "label": "Gas",
-      "value": 54.8,
+      "value": 51.2,
       "color": "#7C8B99"
     },
     {
       "label": "Wind",
-      "value": 15.9,
+      "value": 20.1,
       "color": "#14B8A6"
     },
     {
       "label": "Nuclear",
-      "value": 11.7,
+      "value": 10.9,
       "color": "#22C55E"
     },
     {
       "label": "Biomass",
-      "value": 8.4,
+      "value": 7.6,
       "color": "#A0522D"
     },
     {
       "label": "Net Imports",
-      "value": 3.0,
+      "value": 3.7,
       "color": "#8B5CF6"
     },
     {
       "label": "Other",
-      "value": 2.9,
+      "value": 3.1,
       "color": "#E8B923"
     },
     {
@@ -42,7 +42,7 @@
     },
     {
       "label": "Solar",
-      "value": 1.1,
+      "value": 1.2,
       "color": "#F2A93B"
     },
     {
