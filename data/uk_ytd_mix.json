@@ -1,10 +1,10 @@
 {
   "country": "United Kingdom",
   "period_start": "2026-01-01",
-  "period_end": "2026-12-16",
-  "generated_at_utc": "2026-12-16T16:59:40.018566Z",
+  "period_end": "2026-12-17",
+  "generated_at_utc": "2026-12-17T12:46:07.020784Z",
   "source": "NESO Carbon Intensity API (api.carbonintensity.org.uk)",
-  "periods_averaged": 16809,
+  "periods_averaged": 16850,
   "mix": [
     {
       "label": "Wind",
